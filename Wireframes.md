@@ -1,1 +1,1 @@
-![](https://github.com/locphan2207/Emotion-Diary/blob/master/Home.png)
+![](https://github.com/locphan2207/Emotion-Diary/blob/master/images/wireframes/Home.png)
